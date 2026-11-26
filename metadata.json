@@ -1,0 +1,6 @@
+{
+  "name": "Social Media Campaign Intake Form",
+  "description": "Mobile-friendly campaign intake form with Google Apps Script doPost code generator, single-file HTML export, and Google Sheets integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
